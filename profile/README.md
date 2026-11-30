@@ -13,7 +13,7 @@
 | Проєкт | Статус | Репозиторій | Посилання |
 |---|---|---|---|
 | **Cassette Beasts** | Завершено / Опубліковано | [CassetteBeastsUA](https://github.com/Perekladatska-Bratva/TranslationCassetteBeasts) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3750947342) · [LBK Launcher](https://lbklauncher.com/open/cassette_beasts/perekladatska-bratva) · [GitHub Releases](https://github.com/Perekladatska-Bratva/TranslationCassetteBeasts/releases/latest) · [Crowdin](https://uk.crowdin.com/project/cassete-beasts-ua) |
-| **Persona 3 Reload** | У розробці | [Persona3ReloadUA](https://github.com/Perekladatska-Bratva/Persona3ReloadUA) | Діалоги, таблиці, текстури, шрифти та інструменти збірки |
+| **Persona 3 Reload** | У розробці | [Persona3ReloadUA](https://github.com/Perekladatska-Bratva/Persona3ReloadUA) | *Готується* |
 | **Catherine Classic** | У розробці | *Готується* | Українська локалізація гри |
 | **Сайт спілки** | У розробці | [PerecladatskaBratvaSite](https://github.com/Perekladatska-Bratva/PerecladackaBratvaSite) | Вебсайт «Перекладацької Братви» |
 
