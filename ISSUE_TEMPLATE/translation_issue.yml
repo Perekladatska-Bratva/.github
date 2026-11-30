@@ -1,0 +1,58 @@
+name: Помилка перекладу / одруківка
+description: Повідомити про одруківку, неточність у тексті, проблему з термінологією або обрізання тексту
+labels: ["translation"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версія мода / перекладу
+      placeholder: "Наприклад: v1.0.0 або дата релізу"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: error-type
+    attributes:
+      label: Тип помилки
+      options:
+        - Одруківка / граматика / пунктуація
+        - Помилка змісту / перекладу
+        - Невідповідність термінології / глосарію
+        - Узгодження родів або звертання «ти / ви»
+        - Текст не влазить або обрізається
+        - Неперекладений фрагмент
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Де в грі знайдено
+      description: Вкажіть сцену, діалог, меню, назву предмета або локацію
+      placeholder: "Наприклад: діалог із персонажем у першій главі, меню налаштувань"
+    validations:
+      required: true
+
+  - type: textarea
+    id: original-text
+    attributes:
+      label: Текст із помилкою
+      description: Процитуйте проблемний фрагмент тексту з гри
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Запропонований варіант
+      description: Як, на вашу думку, краще виправити цей фрагмент (необов'язково)
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Скріншот або додатковий контекст
+      description: Можете просто перетягнути скріншот сюди
+    validations:
+      required: false

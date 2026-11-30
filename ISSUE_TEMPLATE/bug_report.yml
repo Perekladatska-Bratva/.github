@@ -1,0 +1,51 @@
+name: Технічна проблема / баг
+description: Повідомити про виліт, проблему зі шрифтами, текстурами, встановленням або роботою мода
+labels: ["technical"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версія мода
+      placeholder: "Наприклад: v1.0.0 або дата релізу"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа та магазин
+      options:
+        - Windows (Steam)
+        - Windows (Epic Games / інше)
+        - Linux / Steam Deck
+        - Інше
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Опис проблеми
+      description: Опишіть, що саме відбувається і що ви очікували побачити
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Кроки для відтворення
+      description: Як відтворити проблему (якщо це можливо)
+      placeholder: |
+        1. Відкрити гру...
+        2. Перейти до...
+        3. Спостерігається помилка...
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Скріншоти або логи
+      description: Додайте скріншоти, текст помилки або логи (необов'язково)
+    validations:
+      required: false
